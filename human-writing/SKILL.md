@@ -18,8 +18,9 @@ careful human writer is the thing to imitate.
 
 Derived from Wikipedia's [Signs of AI
 writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) (CC
-BY-SA 4.0). See `reference.md` for the full catalog and the complete flagged
-vocabulary list.
+BY-SA 4.0). See `reference.md` for the full catalog, the complete flagged
+vocabulary list, and — importantly — the "ineffective indicators" that are
+*not* reliable tells, so you don't overcorrect clean prose into blandness.
 
 ## How to use this skill
 

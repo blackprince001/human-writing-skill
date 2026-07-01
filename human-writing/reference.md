@@ -1,14 +1,17 @@
 # Reference: full catalog of AI-writing tells
 
 Companion to `SKILL.md`. Load this when you want the exhaustive list — every
-category of tell from Wikipedia's [Signs of AI
-writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), plus the
-full flagged-vocabulary list. Source is CC BY-SA 4.0.
+category from Wikipedia's [Signs of AI
+writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), mirrored
+in full, plus the flagged-vocabulary list, the tells that *don't* work, and the
+ones models have since outgrown. Source is CC BY-SA 4.0.
 
 Important caveat, straight from the source: these are *signs*, not proof. Human
 writers use every one of these constructions sometimes. The tell is
 **clustering** — many of them, densely, in text that also says little. A single
-em dash or one "moreover" means nothing. Judge the whole, not the word.
+em dash or one "moreover" means nothing. Judge the whole, not the word. And read
+§ "Ineffective indicators" below before you accuse anything (or over-scrub your
+own draft) — several popular "AI tells" are worthless.
 
 ---
 
@@ -65,25 +68,117 @@ page, look hard.
 - Heading levels skipped (H2 → H4).
 - Horizontal rules / thematic breaks placed right before headings.
 
-## 4. Markup and technical (Wikipedia-specific, but instructive)
+## 4. Markup and technical
 
-- Markdown (`**bold**`, `*italic*`) left in a wikitext context.
-- Broken references, unclosed brackets, malformed templates.
-- Citation problems: dead links, invalid or mismatched DOIs/ISBNs, book cites
-  with no page number, leftover UTM tracking parameters in URLs.
+- Markdown (`**bold**`, `*italic*`) left in a context that uses different markup
+  (e.g. wikitext `'''bold'''`).
+- Broken wikitext: unclosed brackets, malformed templates, invalid syntax.
+- **Leaked machine tokens** — the clearest artifacts of all, because no human
+  types them. The model spills its own internal citation/scaffolding markup into
+  the text:
+  `contentReference`, `oaicite`, `oai_citation`, `attached_file`, `grok_card`,
+  `+1`, `:::writing`, `attribution`, `attributableIndex`. Any of these in a
+  document is near-proof of unedited LLM output. Strip them.
+- `utm_source=` and other UTM tracking parameters left in citation URLs.
 - References to things that don't exist: fake shortcuts, invented policies or
-  templates, nonexistent categories.
+  templates, nonexistent categories, out-of-place categories.
 
-## 5. Chat/comment artifacts (text a model forgot to strip)
+## 5. Citations
 
-- Canned assurances: "This is high-quality, good-faith content adhering to all
-  policies."
-- Unprompted offers: "I welcome feedback and am open to suggestions."
-- Knowledge-cutoff disclaimers: "As of my last update…", speculation about gaps
-  in sources.
-- Emoji used as section markers or emphasis.
-- Placeholder text left in: "[citation needed]", "[example needed]", "insert X
-  here".
+- Broken or dead external links.
+- Invalid or mismatched DOIs / ISBNs.
+- DOIs that resolve to an unrelated article.
+- Book citations with no page number or URL.
+- Named references declared in the reference list but never cited in the body.
+- Incorrect or unconventional reference use generally.
+
+## 6. Communication aimed at the reader (text a model forgot to strip)
+
+- **Collaborative boilerplate:** "This is high-quality, good-faith content
+  adhering to all policies." / "I welcome feedback and am open to suggestions."
+- **Knowledge-cutoff disclaimers:** "As of my last update…"; speculation about
+  gaps in the sources.
+- **Phrasal templates / placeholder text:** "[citation needed]",
+  "[example needed]", "insert X here", "[Author's name]" left in the output.
+- **Emoji** used as section markers or emphasis.
+
+## 7. Miscellaneous (mostly Wikipedia-workflow context)
+
+- **Pronounced shift in writing style:** prose that starts human and abruptly
+  turns formulaic (or vice versa) within one document — a sign of paste-in AI.
+- **Overwhelmingly exhaustive edit summaries:** unnaturally long, itemized
+  change descriptions that explain every edit.
+- **AfC "submission statements":** verbose pre-written notes about notability and
+  sourcing attached to a draft submission.
+- **Pre-placed maintenance templates:** the author tags their own text with
+  citation/quality banners, anticipating objections rather than letting a
+  reviewer find them.
+- **Permissions gaming:** hedging language or templates placed to pre-empt
+  specific policy objections.
+- **Differences between LLMs:** models have distinct fingerprints — e.g. Grok
+  overuses "causal"; GPT-4o and Gemini favor different phrasings. Don't expect
+  one signature.
+
+## 8. Indicators in comments / discussion posts
+
+Beyond the collaborative boilerplate in §6, AI-written talk-page comments show:
+
+- **Canned calls to focus on content, not conduct** — redirecting away from the
+  behavior being questioned.
+- **Complaints that accusers are "acting on speculation"** — without engaging
+  the substance.
+- **Canned requests for source assessment** — asking the accuser to evaluate
+  specific sources instead of answering the concern.
+- **Confusion over why a draft was declined** — responses that address a reason
+  that wasn't the actual one.
+- **Email-like subject lines** and **section titles rendered as plain text**
+  rather than proper markup.
+- **Transcluding maintenance banners** into a comment as if they were citations.
+- **Non-existent policies / shortcuts** and **wikilawyering**, e.g. invoking
+  `WP:PRESERVE` to resist any content removal.
+
+---
+
+## Ineffective indicators — signs that DON'T work
+
+Read this before accusing anything, or before scrubbing your own draft. Several
+widely trusted "AI tells" are unreliable and can flag skilled humans. False
+accusations drive away good writers; check yourself for confirmation bias first.
+
+- **Perfect grammar** — plenty of humans write clean prose; many are
+  professionals.
+- **Mixed casual + formal / "clinical yet emotional" register** — common in
+  people from technical fields, younger writers, neurodivergent writers, or any
+  page edited by several people.
+- **"Bland" or "robotic" prose** — subjective, and real AI output actually skews
+  *positive and verbose*, not flat.
+- **"Fancy", "academic", or "formal" prose** — the AI correlation is with
+  *specific words*, not with formal-sounding writing in general.
+- **Letter-like formatting in isolation** — salutations, sign-offs, and subject
+  lines predate LLMs; newer editors write this way for ordinary reasons. Only a
+  tell when stacked with stronger ones.
+- **Transition words in isolation** — only a handful are AI-overused, and essay
+  writers have always used them; weak on its own.
+- **Unsourced content** — 570,000+ articles predating LLMs lack citations, and
+  modern chatbots often *add* citations (accurate or not).
+- **"Bizarre" wikitext / stray HTML** — usually browser extensions, the content-
+  translation tool, or VisualEditor mistakes, not AI.
+- **Correct wikitext** — normal for anyone using the visual editor or Preview.
+
+## Historical indicators — mostly aged out
+
+Common in ~2023-era models, rare now. Still useful for spotting *old* undetected
+AI edits, but don't expect them from current models.
+
+- **Didactic disclaimers (Nov 2022–2024):** unprompted "it's important to note"
+  safety/controversy caveats aimed at an imagined reader.
+- **Section summaries:** appended "Conclusion" sections and paragraphs that
+  restate their own core idea.
+- **Prompt refusal:** "I'm an AI language model and can't help with that,"
+  sometimes followed by an answer to a nearby different question.
+- **Abrupt cut-offs:** text that stops mid-sentence from a token limit.
+- **Outdated `access-date` parameters:** citation access dates that predate when
+  the text could plausibly have been written.
 
 ---
 
