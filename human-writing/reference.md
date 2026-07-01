@@ -99,6 +99,6 @@ The source is candid about limits:
 - Ordinary human language is increasingly **shaped by exposure to LLMs**, so the
   patterns blur over time.
 
-Practical upshot for writing: don't game a detector. Write with specific
-content, a real voice, and no filler. That defeats every tell on this list at
-the source, because the tells are mostly symptoms of having nothing to say.
+Practical upshot: don't write for the detector. Write something specific, in a
+voice that's yours, and cut whatever only pads. That beats every tell here at
+the source — most of them are just what nothing-to-say looks like.

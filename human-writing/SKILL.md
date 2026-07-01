@@ -11,11 +11,10 @@ description: >-
 
 # Human Writing
 
-Prose written by language models carries a recognizable set of tells. Readers
-notice them, and they make writing feel hollow, promotional, or evasive. This
-skill lists the tells and shows how to write around them. The goal is not to
-hide that a model wrote the text — it is to write *well*, the way a careful
-human writer would.
+Language models leave tells. Readers notice them, and the writing ends up
+feeling hollow or salesy. This skill catalogs the tells and shows how to write
+past them. The point is to write well, not to hide who did the writing — a
+careful human writer is the thing to imitate.
 
 Derived from Wikipedia's [Signs of AI
 writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) (CC
